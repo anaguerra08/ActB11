@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: antiquewhite;
+    align-items: center;
+}
+
+.logo{
+    width: 150px;
+    height: auto;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.cont1{
+    width: 100%;
+    height:  200px;
+    background-color: #277527;
+    
+}
+.cont1_1{
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #699441;
+}
+
+#fruitbox {
+    width: 50%;
+    height: auto;
+    position: relative;
+    padding-bottom: 300px;
+}
+
+/*#frutas {
+    position: absolute;
+    top: 0; 
+    left: 0;
+}*/
+
+.espacio1{
+    height: 70vh;
+}
+
+.cont2{
+    width: 100%;
+    height: 450px;
+    background-color: antiquewhite;
+    position: absolute;
+    bottom: 0;
+    text-align: center;
+}
+
+.contApple{
+    width: fit-content;
+    height: fit-content;
+    position: absolute;
+    bottom: 150px;
+    right: 100px;
+}
+
+.cont3{
+    width: 80%;
+    text-align: center;
+    font-size: 25px;
+    margin: 10%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.cont3Img{
+    width: 500px;
+    height: 500px;
+}
+
+.boton{
+    width: 150px;
+    height: fit-content;
+    padding: 5px;
+    border: 2px solid #699441 ;
+    border-radius: 5px;
+    background-color: #699441;
+    font-family: CoolveticaLight;
+    font-size: 35px;
+}
+
+/*TIPOGRAFIAS*/
+@font-face {
+    font-family: Coolvetica;
+    src: url(../recursos/coolvetica/Coolvetica\ Rg.otf);
+}
+
+@font-face {
+    font-family: CoolveticaLight;
+    src: url(../recursos/coolvetica/Coolvetica\ Hv\ Comp.otf);
+}
+
+@font-face {
+    font-family: Ananda;
+    src: url(../recursos/ananda_2/Ananda\ Personal\ Use.ttf);
+}
+
+header a{
+    font-family: CoolveticaLight;
+    font-size: 50px;
+    text-decoration: none;
+    color: #161616;
+}
+
+a:hover{
+    color: #d6511c;
+    transition: .15s ease-in;
+}
+
+h1{
+    font-family: Coolvetica;
+    font-size: 170px;
+    letter-spacing: .15em;
+}
+
+h2{
+    font-family: Ananda;
+    font-size: 80px;
+    color: #d6511c;
+}
+
+.subtitulo{
+    position: absolute;
+    top: 110px;
+    left: 30%;
+}
+
+h3{
+    font-family: CoolveticaLight;
+    font-size: 100px;
+}
+
+p{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    text-align: left;
+}
+
+.texto{
+    width: 50%;
+    height: fit-content;
+    margin-left: 50px;
+
+}
